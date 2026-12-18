@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Expo Mobile App Boilerplate",
+    "slug": "expo-mobile-app-boilerplate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "expomobileappboilerplate",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "android": {
+      "package": "com.example.expomobileappboilerplate",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4F46E5"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.expomobileappboilerplate",
+      "supportsTablet": false
+    },
+    "web": { "bundler": "metro" },
+    "experiments": { "typedRoutes": true },
+    "plugins": ["expo-router", "expo-font"]
+  }
+}
